@@ -1,13 +1,13 @@
 name: Device test APK (fork only)
 
-# Only on DUC750/SparkyFitness, branch test-apk/set-started-at. Not part of
+# Only on DUC750/SparkyFitness, branches test-apk/**. Not part of
 # the upstream PR. Builds the dev variant (own package id, installs next to the
 # store app) from this branch as a release build with the embedded JS bundle,
 # signed with the debug key.
 on:
   workflow_dispatch:
   push:
-    branches: [test-apk/set-started-at]
+    branches: ['test-apk/**']
 
 jobs:
   apk:
